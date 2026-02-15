@@ -1,0 +1,11 @@
+# Large raw dataset (do not upload)
+data/time_series_60min_singleindex.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor/OS files
+.vscode/
+.DS_Store
+Thumbs.db
