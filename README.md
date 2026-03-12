@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ## Wind Power Generation Time Series Analysis (Python)
 
 ## Overview
@@ -58,6 +57,3 @@ Note: The full OPSD CSV is not included in this repository due to size. This rep
 - Loading and parsing time-series data in Pandas.
 - Using rolling statistics to summarize variability.
 - Producing reproducible plots and a concise technical summary.
-=======
-# wind_power_time_series_python
->>>>>>> 3313c8b7cd1758b2f3a48b2e2bc4c9a799e9d992
