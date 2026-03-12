@@ -24,10 +24,13 @@ A small, reproducible time-series analysis project using wind power generation d
 - `results_stats.txt` stores summary metrics.
 
 ## Outputs
-- `figures/time_series.png`
-- `figures/rolling_windows.png`
-- `figures/distribution.png`
-- `results_stats.txt`
+- figures/time_series.png
+- figures/rolling_windows.png
+- figures/distribution.png
+- results_stats.txt
+- figures/cleaning_before_after.png
+- figures/origin_wind_publication.png
+- sql/queries.sql
 
 ## Results (Sample Summary)
 - Rows analyzed: 500 (hourly samples)
@@ -46,6 +49,7 @@ Interpretation: The time series shows high variability in wind generation, with 
 ## Data Source
 Open Power System Data (OPSD) “Time series” data package:
 https://data.open-power-system-data.org/time_series/
+- Includes SQL query examples and an Origin publication-style figure.
 
 Note: The full OPSD CSV is not included in this repository due to size. This repo uses a small sample (`data/sample.csv`) for reproducibility.
 
